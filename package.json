@@ -1,0 +1,23 @@
+{
+  "name": "learning-harness",
+  "version": "0.1.0",
+  "description": "Repositório-base do curso Engenharia e Arquitetura de Harness para Sistemas Driven AI",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "gate": "tsx scripts/learning-gate.ts",
+    "gate:sprint1": "tsx scripts/learning-gate.ts --sprint=1"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.4.0"
+  }
+}
